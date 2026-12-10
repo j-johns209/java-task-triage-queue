@@ -12,7 +12,7 @@ An object-oriented priority queue and workflow triage engine built with **Java 1
 ## How to Run
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/j-johns209/java-task-triage-queue
    cd java-task-triage-queue
    ```
 2. Run the automated JUnit 5 test suite:
